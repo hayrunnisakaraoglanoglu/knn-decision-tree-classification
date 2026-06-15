@@ -1,4 +1,4 @@
-# Market Prediction Project
+# Machine Learning Classification System
 
 ## Project Description
 This project is a Java-based machine learning application.  
